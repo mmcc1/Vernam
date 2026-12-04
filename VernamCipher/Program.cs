@@ -32,7 +32,9 @@ namespace VernamCipher
 
             string textDeciphered = Encoding.ASCII.GetString(decipheredText);
 
-            Console.WriteLine(textDeciphered);
+            Console.WriteLine("Plain Text: " + textToEncrypt);
+            Console.WriteLine("Cypher Text: " + Convert.ToHexString(cipherText));
+            Console.WriteLine("Decrypted Text: " + textDeciphered);
 
             Console.ReadLine();
         }
